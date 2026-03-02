@@ -38,14 +38,6 @@ La estructura base en HTML y CSS fue proporcionada en el curso, y yo implementé
 - Gestión del estado en JavaScript
 - Actualización dinámica de la interfaz
 - Mejora en la estructuración y limpieza del código
-
-## 🔮 Posibles mejoras futuras
-
-- Persistencia del carrito usando `localStorage`
-- Mejora visual de la interfaz (UI/UX)
-- Añadir contador visual de productos
-- Refactorización del código en módulos
-
 ---
 
 📌 Este proyecto representa una de mis primeras implementaciones prácticas de lógica interactiva en JavaScript.
